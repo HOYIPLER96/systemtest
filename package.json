@@ -1,0 +1,47 @@
+{
+  "name": "yele-education-fee-system",
+  "version": "1.0.0",
+  "description": "业乐教育中心催费管理系统 - 智能化管理学生缴费，自动化催收流程",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "build:vercel": "node build.js",
+    "preview": "vite preview",
+    "start": "node server/index.js",
+    "deploy": "npm run build && gh-pages -d dist",
+    "build:gh-pages": "vite build --base=/yele-education-fee-system/"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "antd": "^5.12.0",
+    "echarts": "^5.4.3",
+    "echarts-for-react": "^3.0.2",
+    "xlsx": "^0.18.5",
+    "axios": "^1.6.0",
+    "dayjs": "^1.11.10",
+    "react-router-dom": "^6.20.0",
+    "zustand": "^4.4.7"
+  },
+  "devDependencies": {
+    "@types/react": "^18.2.37",
+    "@types/react-dom": "^18.2.15",
+    "@vitejs/plugin-react": "^4.1.1",
+    "typescript": "^5.2.2",
+    "vite": "^5.0.0",
+    "gh-pages": "^6.1.0"
+  },
+  "keywords": [
+    "fee-collection",
+    "education",
+    "automation",
+    "react",
+    "typescript",
+    "催费系统",
+    "教育管理"
+  ],
+  "author": "业乐教育中心",
+  "license": "MIT",
+  "homepage": "https://yourusername.github.io/yele-education-fee-system"
+}
